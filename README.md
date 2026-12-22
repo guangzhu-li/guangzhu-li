@@ -6,11 +6,11 @@
 
 | 仓库 | 放什么 | 状态 |
 | --- | --- | --- |
-| [vika-- · 工具学习](https://github.com/guangzhu-li/vika--) | 电脑与工具学习：IOTO、vika、Skill，含插件与资料 | 整理中 |
-| [Workbuddy · 话题资料](https://github.com/guangzhu-li/Workbuddy) | 平时关心的话题：教育、电子书、知识管理，供日后阅读 | 整理中 |
-| [my-first-project · 个人输出](https://github.com/guangzhu-li/my-first-project) | 从 Obsidian 整理上传的文章与系列 | 起步 |
+| [tech-learning · 工具学习](https://github.com/guangzhu-li/tech-learning) | 电脑与工具学习：IOTO、vika、Skill，含插件与资料 | 整理中 |
+| [topics-library · 话题资料](https://github.com/guangzhu-li/topics-library) | 平时关心的话题：教育、电子书、知识管理，供日后阅读 | 整理中 |
+| [writings · 个人输出](https://github.com/guangzhu-li/writings) | 从 Obsidian 整理上传的文章与系列 | 起步 |
 
-> 三个库将分别改名为 tech-learning、topics-library、writings；GitHub 改名后旧链接会自动跳转。
+> 边界口诀：讲怎么用工具 → 工具学习；讲读到什么、关心什么 → 话题资料；自己写的 → 个人输出。
 
 ### 相关仓库（fork，仅作资料引用）
 
