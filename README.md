@@ -14,8 +14,8 @@
 
 ### 相关仓库（fork，仅作资料引用）
 
-- [ebook-treasure-chest](https://github.com/guangzhu-li/ebook-treasure-chest) — 电子书下载链接合集
-- [ioto-update](https://github.com/guangzhu-li/ioto-update) — IOTO 框架更新插件
-- [ioto-tasks-center](https://github.com/guangzhu-li/ioto-tasks-center) — IOTO 任务中心
+- [ebook-treasure-chest](https://github.com/guangzhu-li/ebook-treasure-chest) — 电子书下载链接合集（归 topics-library）
+- [ioto-update](https://github.com/guangzhu-li/ioto-update) — IOTO 框架更新插件（归 tech-learning）
+- [ioto-tasks-center](https://github.com/guangzhu-li/ioto-tasks-center) — IOTO 任务中心（归 tech-learning）
 
 最后更新：2026-12-22
